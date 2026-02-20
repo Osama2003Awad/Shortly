@@ -1,16 +1,119 @@
-# React + Vite
+Login system with role-based access (Admin, User)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Protected routes using custom guards
 
-Currently, two official plugins are available:
+Unauthorized access handling
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+ Routing
 
-## React Compiler
+React Router v6
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Dedicated pages for:
 
-## Expanding the ESLint configuration
+Login
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Home
+
+Dashboard
+
+Posts
+
+Products
+
+Pricing
+
+Admin CRM
+
+Upload
+
+Users (Admin only)
+
+404 Not Found
+
+ Layout System
+
+Persistent Navbar and Sidebar
+
+Layout automatically hidden on:
+
+Login page
+
+Not Found (404) page
+
+Smooth sidebar transitions
+
+ Dark / Light Mode
+
+Theme toggle
+
+Fully styled for both modes
+
+Internationalization (i18n)
+
+Arabic / English language support
+
+RTL / LTR layout switching
+
+ Global Loader
+
+Centralized loading indicator
+
+Controlled via a shared loader service
+
+
+Admin:
+Email: admin@test.com
+Password: 123456
+
+User:
+Email: user@test.com
+Password: 123456
+
+
+project structure 
+
+src/
+│
+├── auth/
+│   └── AuthContext.jsx
+│
+├── components/
+│   ├── layout/
+│   │   ├── Navbar.jsx
+│   │   └── Sidebar.jsx
+        └── Footer.jsx
+│   └── common/
+│       └── Loader.jsx
+│
+├── pages/
+│   ├── Login/
+│   ├── Home/
+│   ├── Dashboard/
+│   ├── Posts/
+│   ├── Pricing/
+│   ├── Product/
+│   ├── Users/
+│   ├── AdminCRM/
+│   ├── Upload/
+│   ├── NotFound/
+│   └── Unauthorized/
+│
+├── routes/
+│   └── AppRoutes.jsx
+│
+├── services/
+│   └── loader.js
+│
+├── theme/
+│   └── ThemeContext.jsx
+│
+├── App.jsx
+└── main.jsx
+
+
+Install dependencies
+npm install
+
+
+Run the project
+npm run dev
