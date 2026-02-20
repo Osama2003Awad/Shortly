@@ -1,0 +1,130 @@
+{
+  "nav": {
+    "features": "Features",
+    "pricing": "Pricing",
+    "posts": "Posts",
+    "users": "Users",
+    "resources": "Resources",
+    "dashboard": "Dashboard",
+    "crm": "CRM",
+    "login": "Login",
+    "signup": "Sign Up",
+    "logout": "Logout",
+    "openSidebar": "Open Sidebar",
+    "openMenu": "Open Menu"
+  },
+
+  "hero": {
+    "title": "More than just shorter links",
+    "description": "Build your brand’s recognition and get detailed insights on how your links are performing.",
+    "cta": "Get Started",
+    "imageAlt": "Working illustration"
+  },
+
+  "shorten": {
+    "placeholder": "Shorten a link here...",
+    "button": "Shorten It!",
+    "copy": "Copy"
+  },
+
+  "statistics": {
+    "title": "Advanced Statistics",
+    "description": "Track how your links are performing across the web with our advanced statistics dashboard."
+  },
+
+  "features": {
+    "brand": {
+      "title": "Brand Recognition",
+      "desc": "Boost your brand recognition with each click. Generic links don’t mean a thing. Branded links help instill confidence in your content."
+    },
+    "records": {
+      "title": "Detailed Records",
+      "desc": "Gain insights into who is clicking your links. Knowing when and where people engage helps inform better decisions."
+    },
+    "customizable": {
+      "title": "Fully Customizable",
+      "desc": "Improve brand awareness and content discoverability through customizable links, supercharging audience engagement."
+    }
+  },
+
+  "boost": {
+    "title": "Boost your links today",
+    "cta": "Get Started"
+  },
+
+  "footer": {
+    "features": {
+      "title": "Features",
+      "linkShortening": "Link Shortening",
+      "brandedLinks": "Branded Links",
+      "analytics": "Analytics"
+    },
+    "resources": {
+      "title": "Resources",
+      "blog": "Blog",
+      "developers": "Developers",
+      "support": "Support"
+    },
+    "company": {
+      "title": "Company",
+      "about": "About",
+      "team": "Our Team",
+      "careers": "Careers",
+      "contact": "Contact"
+    },
+    "social": {
+      "facebook": "Facebook",
+      "twitter": "Twitter",
+      "pinterest": "Pinterest",
+      "instagram": "Instagram"
+    }
+  },
+
+  "dashboard": {
+    "search": "Search",
+    "date": "Tuesday, 18 July",
+    "profile": "Profile image",
+    "change": "Change",
+    "personalInfo": "Personal Information",
+    "address": "Address",
+    "edit": "Edit",
+    "save": "Save",
+    "fields": {
+      "firstName": "First Name",
+      "lastName": "Last Name",
+      "dob": "Date of Birth",
+      "email": "Email",
+      "phone": "Phone",
+      "role": "Role",
+      "country": "Country",
+      "city": "City",
+      "postal": "Postal Code"
+    }
+  },
+
+  "crm": {
+    "statistics": "Statistics",
+    "target": "Target you’ve set for each month",
+    "monthly": "Monthly",
+    "quarterly": "Quarterly",
+    "annually": "Annually",
+    "estimatedRevenue": "Estimated Revenue",
+    "juneGoals": "June Goals",
+    "total": "Total",
+    "products": "Products",
+    "upcoming": "Upcoming Schedule",
+    "recentOrders": "Recent Orders",
+    "search": "Search...",
+    "filter": "Filter"
+  },
+
+  "product": {
+    "title": "Products",
+    "price": "Price",
+    "discount": "Discount",
+    "rating": "Rating",
+    "stock": "Stock",
+    "brand": "Brand",
+    "category": "Category"
+  }
+}
