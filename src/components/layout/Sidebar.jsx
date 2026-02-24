@@ -82,10 +82,7 @@ export default function Sidebar({ isOpen, onCloseSidebar, onPricingClick }) {
             <FontAwesomeIcon icon={faMoneyBillTransfer} />
             <span>{t("nav.posts")}</span>
           </NavLink>
-
-          
          
-
           <NavLink to="/home" className={linkClass} onClick={closeOnMobile}>
             <FontAwesomeIcon icon={faChartPie} />
             <span>{t("nav.resources")}</span>

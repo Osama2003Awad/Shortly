@@ -21,13 +21,14 @@ const USERS = {
 
 export function AuthProvider({ children }) {
   const [user, setUser] = useState(null);
+  const [loading, setLoading] = useState(true); 
 
-  
   useEffect(() => {
     const savedUser = localStorage.getItem("user");
     if (savedUser) {
       setUser(JSON.parse(savedUser));
     }
+    setLoading(false);
   }, []);
 
   const login = (email, password) => {
@@ -40,7 +41,6 @@ export function AuthProvider({ children }) {
       localStorage.setItem("user", JSON.stringify(foundUser));
       return true;
     }
-
     return false;
   };
 
@@ -53,7 +53,8 @@ export function AuthProvider({ children }) {
     <AuthContext.Provider
       value={{
         user,
-        role: user?.role || null, 
+        role: user?.role || null,
+        loading, 
         login,
         logout,
       }}

@@ -1,6 +1,7 @@
 import { useEffect, useState, useRef } from "react";
 import { useTranslation } from "react-i18next";
 import Loader from "../../components/common/Loader";
+import { getProducts } from "../../services/products.api";
 
 export default function Product() {
   const { t } = useTranslation();
@@ -20,10 +21,10 @@ export default function Product() {
     setLoading(true);
 
     try {
-      const res = await fetch(
-        `https://dummyjson.com/products?limit=${limit}&skip=${skipRef.current}`
-      );
-      const data = await res.json();
+      const data = await getProducts({
+        limit,
+        skip: skipRef.current,
+      });
 
       if (!data.products || data.products.length === 0) {
         setHasMore(false);
@@ -80,11 +81,16 @@ export default function Product() {
 
       <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-8">
         {products.map((product) => (
-          <div key={product.id}
+          <div
+            key={product.id}
             className="bg-white dark:bg-[#020617] border border-gray-200 dark:border-slate-800
-            rounded-2xl overflow-hidden shadow-sm hover:shadow-lg transition">
-            <img src={product.thumbnail} alt={product.title}
-              className="w-full h-56 object-cover"/>
+            rounded-2xl overflow-hidden shadow-sm hover:shadow-lg transition"
+          >
+            <img
+              src={product.thumbnail}
+              alt={product.title}
+              className="w-full h-56 object-cover"
+            />
 
             <div className="p-5 space-y-3">
               <h2 className="text-lg font-semibold text-gray-900 dark:text-white line-clamp-2">
@@ -138,7 +144,12 @@ export default function Product() {
         ))}
       </div>
 
-      {loading && <Loader />}
+      
+      {loading && (
+        <div className="py-2">
+          <Loader fullScreen={false} />
+        </div>
+      )}
 
       {hasMore && <div ref={sentinelRef} className="h-10" />}
     </div>

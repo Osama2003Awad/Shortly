@@ -12,10 +12,12 @@ import AdminCRM from "../pages/AdminCRM/AdminCRM";
 import Upload from "../pages/Upload/Upload";
 import Product from "../pages/Product/Product";
 
-
-
 function RequireAuth({ children }) {
-  const { role } = useAuth();
+  const { role, loading } = useAuth();
+
+  if (loading) {
+    return null; 
+  }
 
   if (!role) {
     return <Navigate to="/login" replace />;
@@ -25,7 +27,12 @@ function RequireAuth({ children }) {
 }
 
 function RequireRole({ children, allowedRoles }) {
-  const { role } = useAuth();
+  const { role, loading } = useAuth();
+
+  
+  if (loading) {
+    return null;
+  }
 
   if (!role) {
     return <Navigate to="/login" replace />;
@@ -38,18 +45,13 @@ function RequireRole({ children, allowedRoles }) {
   return children;
 }
 
-
-
 export default function AppRoutes({ pricingLinks }) {
   return (
     <Routes>
-    
       <Route path="/" element={<Login />} />
 
-     
       <Route path="/login" element={<Login />} />
 
-      
       <Route path="/home" element={
           <RequireAuth>
             <Home pricingLinks={pricingLinks} />
@@ -60,7 +62,7 @@ export default function AppRoutes({ pricingLinks }) {
           <RequireAuth>
             <Pricing pricingLinks={pricingLinks} />
           </RequireAuth>
-        } />
+        }/>
 
       <Route path="/posts" element={
           <RequireRole allowedRoles={["Admin", "User"]}>
@@ -96,7 +98,7 @@ export default function AppRoutes({ pricingLinks }) {
           <RequireRole allowedRoles={["Admin", "User"]}>
             <Upload />
           </RequireRole>
-      }/>
+        }/>
 
       <Route path="/unauthorized" element={<Unauthorized />} />
       <Route path="*" element={<NotFound />} />

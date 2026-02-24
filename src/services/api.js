@@ -2,7 +2,7 @@ import axios from "axios";
 import { startLoading, stopLoading } from "./loader";
 
 const api = axios.create({
-  baseURL: "https://jsonplaceholder.typicode.com",
+  baseURL: import.meta.env.VITE_USERS_API,
 });
 
 api.interceptors.request.use(
